@@ -10,7 +10,7 @@ public final class ConfiguracionRegistro {
         ConfiguracionRegistro INSTANCIA = new ConfiguracionRegistro();
         ConfiguracionRegistro();
         // configuracion
-        private
+        private static final Set<String> DOMINIOS = Set.of(" edu.ups");
      
         
         
