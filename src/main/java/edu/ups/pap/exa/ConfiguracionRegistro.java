@@ -7,12 +7,11 @@ public final class ConfiguracionRegistro {
  //builder 
     public static ConfiguracionRegistro obtenerInstancia() {
         // TODO  
-        
+        ConfiguracionRegistro INSTANCIA = new ConfiguracionRegistro();
+        ConfiguracionRegistro();
         // configuracion
-            
-     static ConfiguracionRegistro(){
-            
-     }
+        private
+     
         
         
         return null;
