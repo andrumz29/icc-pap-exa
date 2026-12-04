@@ -6,8 +6,13 @@ public final class ConfiguracionRegistro {
     private ConfiguracionRegistro() {}
 
     public static ConfiguracionRegistro obtenerInstancia() {
-        // TODO
+        // TODO  
+        
+        
+        
+        
         return null;
+
     }
 
     public Set<String> dominiosPermitidos() {
