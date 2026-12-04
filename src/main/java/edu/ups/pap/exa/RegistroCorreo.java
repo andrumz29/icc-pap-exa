@@ -15,9 +15,17 @@ public final class RegistroCorreo implements Registro {
      * 
      * @see edu.ups.pap.exa.Registro#registrar(edu.ups.pap.exa.Solicitud)
      */
+
+    //String REGEX == "^[a-z]{3}+(/.[A-Z]{3})+(/.[A-Z]{3})$"
     @Override
     public boolean registrar(Solicitud solicitud) {
+        
         // TODO
+        if(solicitud==null){
+            return false;
+        }
+         
+
         return false;
     }
 }

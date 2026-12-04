@@ -1,6 +1,8 @@
 package edu.ups.pap.exa;
 
 public final class ServicioRegistro implements Registro {
+    
+    //OBSERVER 
     public ServicioRegistro(Registro registro) {
         // TODO
     }

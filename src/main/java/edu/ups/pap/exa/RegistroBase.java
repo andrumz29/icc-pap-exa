@@ -12,13 +12,17 @@ public final class RegistroBase implements Registro {
         
         // TODO
         if(solicitud != null){
-                System.out.println("Codigo Valido");
+                //codigo valido
                 return false;
         }
         
         String codigo = solicitud.codigo();
 
-        return false;
+        if(codigo==null || codigo.isBlank() ){
+            return false;
+        }
+
+        return true;
     }
 
    
