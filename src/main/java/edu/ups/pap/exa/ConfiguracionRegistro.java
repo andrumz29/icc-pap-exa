@@ -8,9 +8,10 @@ public final class ConfiguracionRegistro {
     public static ConfiguracionRegistro obtenerInstancia() {
         // TODO  
         ConfiguracionRegistro INSTANCIA = new ConfiguracionRegistro();
-        ConfiguracionRegistro();
+       // ConfiguracionRegistro();
         // configuracion
-        private static final Set<String> DOMINIOS = Set.of(" edu.ups");
+        // no termine queria validar el dominio
+        //private static final Set<String> DOMINIOS = Set.of(" edu.ups");
      
         
         
