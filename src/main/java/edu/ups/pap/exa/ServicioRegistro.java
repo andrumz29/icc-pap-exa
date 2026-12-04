@@ -4,6 +4,7 @@ public final class ServicioRegistro implements Registro {
     
     //OBSERVER 
     public ServicioRegistro(Registro registro) {
+        
         // TODO
     }
 
@@ -17,6 +18,7 @@ public final class ServicioRegistro implements Registro {
 
     @Override
     public boolean registrar(Solicitud solicitud) {
+        
         // TODO
         return false;
     }

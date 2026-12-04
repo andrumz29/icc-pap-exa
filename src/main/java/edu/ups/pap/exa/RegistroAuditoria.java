@@ -27,7 +27,9 @@ public final class RegistroAuditoria implements Registro {
 
     public List<Intento> historial() {
         // TODO: return List.copyOf(intentos);
-
+        for (Intento intento : intentos) {
+            intento.aceptada();
+        }
         return null;
     }
 }
